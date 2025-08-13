@@ -20,7 +20,7 @@
   </style>
 </head>
 <body>
-  <model-viewer src="cpl 091.glb" 
+  <model-viewer src="cpl_091.glb" 
                 ar 
                 ar-modes="scene-viewer quick-look webxr" 
                 camera-controls 
@@ -28,4 +28,5 @@
                 alt="Modelo 3D">
   </model-viewer>
 </body>
+
 </html>
